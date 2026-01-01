@@ -1,0 +1,238 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: EMI_VL1N
+  Type: ModbusTag
+  DataType: Float
+- Name: EM1_VL2N
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 2
+- Name: EM1_VL3N
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 4
+- Name: EM1_VLN_AVG
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 6
+- Name: EM1_VL1L2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 8
+- Name: EM1_VL2L3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 10
+- Name: EM1_VL3L1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 12
+- Name: EM1_VL_L_AVG
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 14
+- Name: EM1_IL1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 16
+- Name: EM1_IL2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 18
+- Name: EM1_IL3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 20
+- Name: EM1_ILN_AVG
+  Type: ModbusTag
+  DataType: Int32
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 22
+- Name: EM1_PFL1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 24
+- Name: EM1_PFL2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 26
+- Name: EM1_PFL3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 28
+- Name: EM1_PF_AVG
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 30
+- Name: EM1_FREQ
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 32
+- Name: EM1_APL1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 34
+- Name: EM1_APL2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 36
+- Name: EM1_APL3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 38
+- Name: EM1_AP_TOTAL
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 40
+- Name: EM1_RPL1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 42
+- Name: EM1_RPL2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 44
+- Name: EM1_RPL3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 46
+- Name: EM1_RP_TOTAL
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 48
+- Name: EM1_APPL1
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 50
+- Name: EM1_APPL2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 52
+- Name: EM1_APPL3
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 54
+- Name: EM1_APP_TOTAL
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 56
+- Name: EM1_TOTAL_ACTIVE_ENERGY
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 58

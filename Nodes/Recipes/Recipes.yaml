@@ -1,0 +1,4 @@
+Name: Recipes
+Type: RecipesCategoryFolder
+Children:
+- File: DATABASE/DATABASE.yaml
